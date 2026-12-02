@@ -1,0 +1,17 @@
+{
+  "$schema": "whats-new.schema.json",
+  "items": [
+    {
+      "date": "2026-12-01",
+      "title": "Devember 2026: 25 Days of Developer Discovery",
+      "description": "Unwrap daily tech insights, expert sessions, and hands-on learning.",
+      "link": "https://aka.ms/devember"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "What's in your code? GitHub Advanced Security self-check",
+      "description": "Vulnerable code, exposed secrets and risky dependencies can sit unnoticed in repositories for years. GitHub Advanced Security finds them in your existing code and stops new ones at the pull request, without slowing developers down. Take the 2-minute self-check.",
+      "link": "https://aka.ms/whatsinyourcode"
+    }
+  ]
+}

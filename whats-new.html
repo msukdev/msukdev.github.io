@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="The latest resources, announcements and links from UK Developer Solutions Engineering."
+    />
+    <title>What's New - UK Developer Solutions Engineering</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a
+          class="brand"
+          href="index.html"
+          aria-label="UK Developer Solutions Engineering home"
+        >
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span class="brand-name">UK DevSE</span>
+          <span class="brand-description">Developer Solutions Engineering</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="events.html">Events</a>
+          <a href="whats-new.html" aria-current="page">What's New</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero hero-page" aria-labelledby="whats-new-title">
+        <div class="wrap">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">What's New</span>
+          </nav>
+          <p class="hero-label">
+            <span class="status-dot" aria-hidden="true"></span>
+            UK DevSE
+          </p>
+          <h1 id="whats-new-title">
+            <span class="gradient-text">What's New</span>
+          </h1>
+          <p class="hero-lede">The latest resources, announcements and links</p>
+        </div>
+      </section>
+
+      <div class="wrap events-content">
+        <section aria-labelledby="latest-title">
+          <div class="event-section-heading">
+            <h2 id="latest-title">Latest</h2>
+          </div>
+          <ol id="whats-new-list" class="news-list"></ol>
+          <p id="whats-new-empty" class="news-empty" hidden>
+            Nothing new yet - check back soon.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>&copy; 2026 UK Developer Solutions Engineering</p>
+        <nav aria-label="Footer navigation">
+          <a href="index.html">Home</a>
+          <a href="events.html">Events</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script>
+      const DATE_PATTERN = /^(\d{4})-(\d{2})-(\d{2})$/;
+
+      function parseItemDate(value) {
+        const match = DATE_PATTERN.exec(value ?? "");
+        if (!match) return null;
+        const [year, month, day] = match.slice(1).map(Number);
+        const date = new Date(Date.UTC(year, month - 1, day));
+        if (
+          date.getUTCFullYear() !== year ||
+          date.getUTCMonth() !== month - 1 ||
+          date.getUTCDate() !== day
+        ) {
+          return null;
+        }
+        return date;
+      }
+
+      function formatPart(date, options) {
+        return new Intl.DateTimeFormat("en-GB", {
+          timeZone: "UTC",
+          ...options,
+        }).format(date);
+      }
+
+      function createElement(tag, className, text) {
+        const element = document.createElement(tag);
+        if (className) element.className = className;
+        if (text !== undefined) element.textContent = text;
+        return element;
+      }
+
+      function createNewsItem(item, date) {
+        const listItem = createElement("li", "news-item");
+
+        const time = createElement("time", "news-date");
+        time.dateTime = item.date;
+        time.setAttribute(
+          "aria-label",
+          formatPart(date, { day: "numeric", month: "long", year: "numeric" }),
+        );
+        time.append(
+          createElement("span", "day", formatPart(date, { day: "numeric" })),
+          createElement("span", "month", formatPart(date, { month: "short" })),
+          createElement("span", "year", formatPart(date, { year: "numeric" })),
+        );
+
+        const details = createElement("div", "news-details");
+        details.append(
+          createElement("h3", null, item.title),
+          createElement("p", "news-desc", item.description),
+        );
+
+        const link = createElement("a", "event-link", "Read more ");
+        link.href = item.link;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        const arrow = createElement("span", null, "\u2197");
+        arrow.setAttribute("aria-hidden", "true");
+        const hint = createElement("span", "visually-hidden", "(opens in a new tab)");
+        link.append(arrow, hint);
+        details.append(link);
+
+        listItem.append(time, details);
+        return listItem;
+      }
+
+      async function loadWhatsNew() {
+        const list = document.getElementById("whats-new-list");
+        const empty = document.getElementById("whats-new-empty");
+        try {
+          const response = await fetch("whats-new.json");
+          const data = await response.json();
+          const items = (data.items ?? [])
+            .map((item) => ({ item, date: parseItemDate(item.date) }))
+            .filter(({ item, date }) => {
+              const valid =
+                date && item.title && item.description && /^https?:\/\//.test(item.link);
+              if (!valid) console.error("Invalid What's New item:", item);
+              return valid;
+            })
+            .sort(
+              (a, b) =>
+                b.date - a.date || a.item.title.localeCompare(b.item.title),
+            );
+
+          items.forEach(({ item, date }) => {
+            list.appendChild(createNewsItem(item, date));
+          });
+          empty.hidden = items.length > 0;
+        } catch (error) {
+          console.error("Error loading What's New:", error);
+          empty.hidden = false;
+        }
+      }
+
+      loadWhatsNew();
+    </script>
+  </body>
+</html>

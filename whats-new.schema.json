@@ -1,0 +1,58 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://msukdev.github.io/whats-new.schema.json",
+  "title": "What's New Configuration",
+  "description": "Schema for resources displayed on the UK Developer Solutions Engineering What's New page",
+  "type": "object",
+  "required": [
+    "items"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "Reference to this JSON schema"
+    },
+    "items": {
+      "type": "array",
+      "description": "Array of What's New items. The page sorts them newest first, so file order does not matter.",
+      "items": {
+        "type": "object",
+        "required": [
+          "date",
+          "title",
+          "description",
+          "link"
+        ],
+        "properties": {
+          "date": {
+            "type": "string",
+            "description": "Date the item was added, in ISO format YYYY-MM-DD. Displayed as e.g. '1 Dec 2026'.",
+            "format": "date",
+            "pattern": "^\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$",
+            "examples": [
+              "2026-12-01"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "description": "Item title",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "description": "Short plain-text description of the resource",
+            "minLength": 1
+          },
+          "link": {
+            "type": "string",
+            "description": "URL of the resource. Opens in a new browser tab.",
+            "format": "uri",
+            "pattern": "^https?://"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

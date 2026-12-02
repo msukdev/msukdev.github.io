@@ -153,17 +153,6 @@ svg {
   color: #fff;
 }
 
-.site-nav .nav-contact {
-  margin-left: 6px;
-  border: 1px solid rgba(240, 246, 252, 0.15);
-  background: #238636;
-  color: #fff;
-}
-
-.site-nav .nav-contact:hover {
-  background: #1a7130;
-}
-
 .hero {
   position: relative;
   isolation: isolate;
@@ -257,6 +246,19 @@ svg {
 
 .hero-lede a:hover {
   color: #b6dcff;
+}
+
+.contact-email {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contact-email-icon {
+  width: 1.5em;
+  height: 1.5em;
+  flex: none;
+  color: #fff;
 }
 
 .hero-actions {
@@ -435,7 +437,7 @@ svg {
 
 .links-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
 }
 
@@ -475,6 +477,11 @@ svg {
 .icon-green {
   background: rgba(46, 160, 67, 0.16);
   color: var(--green);
+}
+
+.icon-blue {
+  background: rgba(56, 139, 253, 0.16);
+  color: var(--blue);
 }
 
 .icon-purple {
@@ -736,6 +743,154 @@ svg {
   font-size: 14px;
 }
 
+.news-list {
+  display: grid;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.news-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  transition: border-color 0.2s ease;
+}
+
+.news-item:hover {
+  border-color: #63788d;
+}
+
+.news-date {
+  width: 76px;
+  display: flex;
+  flex: 0 0 76px;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 6px;
+  border: 1px solid rgba(121, 192, 255, 0.22);
+  border-radius: 9px;
+  background: rgba(56, 139, 253, 0.12);
+  color: var(--blue);
+  text-align: center;
+}
+
+.news-date .day {
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.news-date .month {
+  margin-top: 3px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.news-date .year {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.news-details {
+  min-width: 0;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.news-details h3 {
+  font-size: 18px;
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+.news-desc {
+  margin: 8px 0 14px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.news-empty {
+  color: var(--muted);
+}
+
+.team-section {
+  margin-top: 40px;
+}
+
+.team-list {
+  max-width: 32rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.team-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border-muted);
+}
+
+.team-avatar {
+  display: grid;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 650;
+  object-fit: cover;
+}
+
+.social-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.social-icon {
+  width: 20px;
+  height: 20px;
+  flex: none;
+  color: var(--blue);
+}
+
+.team-social-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px;
+}
+
+.team-social-link:hover .social-icon {
+  color: var(--text);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
 .site-footer {
   padding: 28px 0;
   border-top: 1px solid var(--border-muted);
@@ -765,7 +920,8 @@ svg {
 }
 
 @media (max-width: 900px) {
-  .event-grid {
+  .event-grid,
+  .links-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -801,10 +957,6 @@ svg {
   .site-nav a {
     padding: 7px 8px;
     font-size: 13px;
-  }
-
-  .site-nav .nav-contact {
-    margin-left: 3px;
   }
 
   .hero-home {
@@ -875,6 +1027,16 @@ svg {
     flex-basis: 60px;
   }
 
+  .news-item {
+    gap: 14px;
+    padding: 18px;
+  }
+
+  .news-date {
+    width: 64px;
+    flex-basis: 64px;
+  }
+
   .series-card {
     flex-wrap: wrap;
     padding: 20px;
@@ -892,7 +1054,8 @@ svg {
 
   .button,
   .link-card,
-  .event-card {
+  .event-card,
+  .news-item {
     transition: none;
   }
 }
