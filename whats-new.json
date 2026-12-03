@@ -2,6 +2,12 @@
   "$schema": "whats-new.schema.json",
   "items": [
     {
+      "date": "2026-11-28",
+      "title": "GitHub Universe 2026",
+      "description": "Discover the newest agentic tools and features unveiled during our global developer event - links to sessions and announcements.",
+      "link": "https://github.github.com/universe-2026-customer-session-recap/"
+    },
+    {
       "date": "2026-12-01",
       "title": "Devember 2026: 25 Days of Developer Discovery",
       "description": "Unwrap daily tech insights, expert sessions, and hands-on learning.",
