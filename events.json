@@ -9,49 +9,8 @@
             "title": "GitHub Universe on the Road",
             "location": "London",
             "time": "9:00 AM — 5:00 PM UK",
-            "description": "What's next in AI-powered software development",
+            "description": "What's next in AI-powered software development.",
             "link": "https://github.registration.goldcast.io/events/5350e059-cd62-4980-96ea-3a957b981344"
-        },
-        {
-            "type": "partner",
-            "year": 2026,
-            "month": "NOV",
-            "day": "25",
-            "title": "Future of AI-Native Software Engineering",
-            "location": "London",
-            "time": "6:00 PM - 9:30 PM UK",
-            "description": "Partner: EPAM",
-            "link": "https://luma.com/xjbpfwlv"
-        },
-        {
-            "type": "virtual",
-            "year": 2026,
-            "month": "NOV",
-            "day": "24",
-            "title": "Universe Under the Hood",
-            "time": "5:00 PM - 6:00 PM UK",
-            "description": "Live demos of GitHub Copilot workflows, code review and security fixes.",
-            "link": "https://github.registration.goldcast.io/events/e6708c6c-1fca-448f-a240-d266b488f409"
-        },
-        {
-            "type": "virtual",
-            "year": 2026,
-            "month": "DEC",
-            "day": "2",
-            "title": "Universe Under the Hood",
-            "time": "4:00 PM - 5:00 PM UK",
-            "description": "Live demos of GitHub Copilot workflows, code review and security fixes.",
-            "link": "https://github.registration.goldcast.io/events/95cffdad-240a-4ac0-8234-3ff8be703f87"
-        },
-        {
-            "type": "virtual",
-            "year": 2026,
-            "month": "DEC",
-            "day": "3",
-            "title": "Trust What You Ship",
-            "time": "12:00 PM UK",
-            "description": "Governance, Security & Code Quality in the Agentic Era",
-            "link": "https://github.registration.goldcast.io/events/4a1422fd-55ef-4d4f-924b-b83d6437ed9b"
         },
         {
             "type": "virtual",
@@ -84,14 +43,14 @@
             "link": "https://github.registration.goldcast.io/events/c79cde8d-04f5-4019-bda5-a618a7d281c4"
         },
         {
-            "type": "online-lab",
-            "year": 2026,
-            "month": "DEC",
-            "day": "1",
-            "title": "GitHub Copilot Hands-on Lab",
-            "time": "9:00 AM - 1:00 PM UK",
-            "description": "Advanced exercises across the SDLC",
-            "link": "https://msevents.microsoft.com/event?id=3478325169"
+            "type": "virtual",
+            "year": 2027,
+            "month": "JAN",
+            "day": "28",
+            "title": "Mastering GitHub Copilot Across the SDLC",
+            "time": "5:00 PM - 9:00 PM UK",
+            "description": "Hands-on lab is designed to give developers practical experience.",
+            "link": "https://msevents.microsoft.com/event?id=2738309502"
         },
         {
             "type": "online-lab",
@@ -100,7 +59,7 @@
             "day": "10",
             "title": "GitHub Copilot Hands-on Lab",
             "time": "9:00 AM - 1:00 PM UK",
-            "description": "Advanced exercises across the SDLC",
+            "description": "Advanced exercises across the SDLC.",
             "link": "https://msevents.microsoft.com/event?id=2929165418"
         },
         {
@@ -110,7 +69,7 @@
             "day": "15",
             "title": "GitHub Copilot Hands-on Lab",
             "time": "9:00 AM - 1:00 PM UK",
-            "description": "Advanced exercises across the SDLC",
+            "description": "Advanced exercises across the SDLC.",
             "link": "https://msevents.microsoft.com/event?id=2515205306"
         }
     ]
