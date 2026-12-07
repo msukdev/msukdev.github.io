@@ -43,16 +43,6 @@
             "link": "https://github.registration.goldcast.io/events/c79cde8d-04f5-4019-bda5-a618a7d281c4"
         },
         {
-            "type": "virtual",
-            "year": 2027,
-            "month": "JAN",
-            "day": "28",
-            "title": "Mastering GitHub Copilot Across the SDLC",
-            "time": "5:00 PM - 9:00 PM UK",
-            "description": "Hands-on lab is designed to give developers practical experience.",
-            "link": "https://msevents.microsoft.com/event?id=2738309502"
-        },
-        {
             "type": "online-lab",
             "year": 2026,
             "month": "DEC",
@@ -71,6 +61,16 @@
             "time": "9:00 AM - 1:00 PM UK",
             "description": "Advanced exercises across the SDLC.",
             "link": "https://msevents.microsoft.com/event?id=2515205306"
+        },
+        {
+            "type": "online-lab",
+            "year": 2027,
+            "month": "JAN",
+            "day": "28",
+            "title": "Mastering GitHub Copilot Across the SDLC",
+            "time": "5:00 PM - 9:00 PM UK",
+            "description": "Hands-on lab is designed to give developers practical experience.",
+            "link": "https://msevents.microsoft.com/event?id=2738309502"
         }
     ]
 }
