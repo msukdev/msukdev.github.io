@@ -2,15 +2,15 @@
     "$schema": "./events.schema.json",
     "events": [
         {
-            "type": "in-person",
-            "year": 2026,
-            "month": "DEC",
-            "day": "8",
-            "title": "GitHub Universe on the Road",
-            "location": "London",
-            "time": "9:00 AM — 5:00 PM UK",
-            "description": "What's next in AI-powered software development.",
-            "link": "https://github.registration.goldcast.io/events/5350e059-cd62-4980-96ea-3a957b981344"
+            "type": "partner",
+            "year": 2027,
+            "month": "FEB",
+            "day": "25",
+            "title": "The Future of AI-Native Software Engineering",
+            "location": " EPAM System, London",
+            "time": "6:00 PM - 9:30 PM UK",
+            "description": "Meetup for developers, engineering leaders, and AI practitioners.",
+            "link": "https://luma.com/calendar/cal-krHVFM9dEivLZtu"
         },
         {
             "type": "virtual",
@@ -31,6 +31,16 @@
             "time": "12:00 PM UK",
             "description": "Measuring what matters.",
             "link": "https://github.registration.goldcast.io/events/62e69e6d-db48-4796-a85e-0fff74bd7ab4"
+        },
+        {
+            "type": "virtual",
+            "year": 2026,
+            "month": "DEC",
+            "day": "15",
+            "title": "GitHub Copilot Day",
+            "time": "4:00 PM - 7:00 PM UK",
+            "description": "Announcements, live coding, and demos of Copilot Fusion and workflow automations.",
+            "link": "https://developer.microsoft.com/en-us/reactor/events/27853/"
         },
         {
             "type": "virtual",
