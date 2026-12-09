@@ -2,6 +2,17 @@
     "$schema": "./events.schema.json",
     "events": [
         {
+            "type": "in-person",
+            "year": 2027,
+            "month": "FEB",
+            "day": "8",
+            "title": "Open Hack – Lost in London",
+            "location": "Microsoft Paddington Office, 2 Kingdom Street, London, W2 6BD",
+            "time": "9:30 AM - 4:00 PM GMT",
+            "description": "Build AI agents and Agent-to-Agent solutions in a challenge-based Open Hack.",
+            "link": "https://msevents.microsoft.com/event?id=4217802887"
+        },
+        {
             "type": "partner",
             "year": 2027,
             "month": "FEB",
@@ -11,16 +22,6 @@
             "time": "6:00 PM - 9:30 PM UK",
             "description": "Meetup for developers, engineering leaders, and AI practitioners.",
             "link": "https://luma.com/calendar/cal-krHVFM9dEivLZtu"
-        },
-        {
-            "type": "virtual",
-            "year": 2026,
-            "month": "DEC",
-            "day": "9",
-            "title": "Universe Under the Hood",
-            "time": "9:30 AM - 10:30 AM UK",
-            "description": "Live demos of GitHub Copilot workflows, code review and security fixes.",
-            "link": "https://github.registration.goldcast.io/events/c6e95a38-19c6-4dfd-bf75-a9636a09761f"
         },
         {
             "type": "virtual",

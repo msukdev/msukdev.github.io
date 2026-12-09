@@ -30,7 +30,7 @@
         "properties": {
           "type": {
             "type": "string",
-            "description": "Event type: in-person, conference, virtual,             online-lab (On-line Labs), or partner",
+            "description": "Event type: in-person, conference, virtual,  online-lab (On-line Labs), or partner",
             "enum": [
               "in-person",
               "conference",
